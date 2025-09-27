@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://d311kegkodm7u"]
+
+[ext_resource type="AudioStream" uid="uid://62d7p32l6ias" path="res://Sahiba Lyrics - Aditya Rikhari • saahiba, aaye ghar kaahe na.mp3" id="1_71gaq"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_71gaq")
